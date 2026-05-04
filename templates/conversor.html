@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conversor</title>
+</head>
+<body>
+    <h1>Conversor de Bases</h1>
+    <form method="POST">
+        Número: <input type="text" name="numero" required><br>
+        Base de origem:
+        <select name="base_origem">
+            <option value="decimal">Decimal</option>
+            <option value="binario">Binário</option>
+            <option value="hexadecimal">Hexadecimal</option>
+            <option value="octal">Octal</option>
+        </select><br>
+        Converter para:
+        <select name="base_destino">
+            <option value="decimal">Decimal</option>
+            <option value="binario">Binário</option>
+            <option value="hexadecimal">Hexadecimal</option>
+            <option value="octal">Octal</option>
+        </select><br>
+        <button type="submit">Converter</button>
+    </form>
+
+    {% if resultado %}
+        <h2>Resultado: {{ resultado }}</h2>
+    {% endif %}
+</body>
+</html>
